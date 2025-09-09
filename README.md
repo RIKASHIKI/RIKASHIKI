@@ -17,7 +17,18 @@
 ## 🛠️ Keahlian & Teknologi
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,html,css,js,php,mysql,python,c,arduino,nodejs,androidstudio,bootstrap,laravel,npm,cpp" />
+  <img src="https://skillicons.dev/icons?i=git,github,html,css,js,php,mysql,python,c,arduino,nodejs,androidstudio,bootstrap,laravel,npm,cpp,discord,bots,md,nextjs,replit,wordpress" />
+</p>
+
+---
+
+## 🤖 AI Prompters
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
 ---
@@ -78,3 +89,6 @@
     <img src="https://img.shields.io/badge/Youtube-RIKASHIKI-red?style=for-the-badge&logo=YouTube&logoColor=red" alt="YouTube" />
   </a>
 </p>
+
+
+
