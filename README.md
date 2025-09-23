@@ -22,7 +22,7 @@
 
 ---
 
-## 🤖 AI Prompters
+## 🤖 AI
 
 <p align="center">
   <img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
