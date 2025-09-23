@@ -42,6 +42,12 @@
   <a href="https://github.com/RIKASHIKI/convoychat">
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=RIKA&theme=tokyonight" />
   </a>
+  <a href="https://github.com/RIKASHIKI/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=RIKAV2&theme=tokyonight" />
+  </a>
+  <a href="https://github.com/RIKASHIKI/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=collect_weather_data&theme=tokyonight" />
+  </a>
 </p>
 
 ---
