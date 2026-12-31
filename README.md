@@ -14,7 +14,7 @@
 
 ## About
 
-I am **Hari AMD**, known online as **Rikashiki**. I am a student based in South Kalimantan, Indonesia, with a strong interest in software development, embedded systems, web technologies, and artificial intelligence.
+I am **Hari AMD**, known online as **Rikashiki**. with a strong interest in software development, embedded systems, web technologies, and artificial intelligence.
 
 I enjoy learning new technologies and building practical solutions that combine clean implementation with useful real-world applications.
 
