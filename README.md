@@ -45,10 +45,3 @@ I enjoy learning new technologies and building practical solutions that combine 
 
 </div>
 
-## Let's Connect
-
-I am open to collaboration, learning opportunities, and discussions about software development and emerging technologies.
-
-- **GitHub:** [RIKASHIKI](https://github.com/RIKASHIKI)
-- **Instagram:** [@rks_1542](https://instagram.com/rks_1542)
-- **Telegram:** [@RIKASHIKI](https://t.me/RIKASHIKI)
