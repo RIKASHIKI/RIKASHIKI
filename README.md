@@ -27,27 +27,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Nvidia-000000?style=for-the-badge&logo=nvidia&logoColor=green" alt="Nvidia" />
   <img src="https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-</p>
-
----
-
-## 🚀 Proyek Unggulan
-
-<p align="center">
-  <a href="https://github.com/RIKASHIKI/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=pbp&theme=tokyonight" />
-  </a>
-  <a href="https://github.com/RIKASHIKI/convoychat">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=RIKA&theme=tokyonight" />
-  </a>
-  <a href="https://github.com/RIKASHIKI/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=RIKAV2&theme=tokyonight" />
-  </a>
-  <a href="https://github.com/RIKASHIKI/github-readme-stats">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=RIKASHIKI&repo=collect_weather_data&theme=tokyonight" />
-  </a>
 </p>
 
 ---
